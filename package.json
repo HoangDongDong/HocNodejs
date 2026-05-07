@@ -1,0 +1,11 @@
+{
+  "name": "xinchao",
+  "version": "1.0.0",
+  "description": "chao the gioi",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "author": "Hoang Van Dong",
+  "license": "ISC"
+}
